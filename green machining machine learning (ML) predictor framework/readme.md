@@ -1,4 +1,4 @@
-# AlvynGrinder
+# Green machining machine learning (ML) predictor framework
 
 ### Machine Learning–Based Grinding Surface Roughness Prediction and Digitalization Application
 
